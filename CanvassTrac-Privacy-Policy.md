@@ -6,7 +6,7 @@ This privacy policy governs your use of the software application CanvassTrac (â€
  
 ## What information does the Application obtain and how is it used? ##
 ### User Provided Information ###
-The Application does not gather any user-provided information.
+The Application does not gather any user-provided information, other than responses to survey questions.
  
 ## Automatically Collected Information ##
 The Application does not automatically collect any information.
